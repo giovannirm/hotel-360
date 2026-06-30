@@ -1,0 +1,61 @@
+:root {
+  /* Color system */
+  --c-bg: #0c0f14;
+  --c-bg-elevated: #131820;
+  --c-bg-card: #1a2030;
+  --c-bg-subtle: #f4f1ec;
+  --c-surface: #ffffff;
+  --c-text: #0f1419;
+  --c-text-inverse: #f0ece4;
+  --c-muted: #6b7280;
+  --c-muted-light: #9ca3af;
+  --c-primary: #0f2744;
+  --c-primary-mid: #1a3a5c;
+  --c-accent: #c4a052;
+  --c-accent-light: #e8d5a3;
+  --c-accent-dark: #9a7b32;
+  --c-whatsapp: #25d366;
+  --c-whatsapp-hover: #1fb855;
+  --c-border: rgba(15, 39, 68, 0.1);
+  --c-border-light: rgba(255, 255, 255, 0.08);
+  --c-glass: rgba(255, 255, 255, 0.06);
+  --c-glass-border: rgba(255, 255, 255, 0.12);
+
+  /* Tier colors */
+  --tier-basic: #64748b;
+  --tier-classic: #3b82f6;
+  --tier-premium: #8b5cf6;
+  --tier-family: #10b981;
+  --tier-exec: #06b6d4;
+  --tier-duplex: #0f2744;
+  --tier-event: #c4a052;
+  --tier-commercial: #ef4444;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 5rem;
+
+  /* Layout */
+  --container: 1240px;
+  --nav-h: 76px;
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Effects */
+  --shadow-sm: 0 2px 8px rgba(15, 20, 25, 0.06);
+  --shadow: 0 8px 32px rgba(15, 20, 25, 0.1);
+  --shadow-lg: 0 20px 60px rgba(15, 20, 25, 0.15);
+  --shadow-glow: 0 0 40px rgba(196, 160, 82, 0.15);
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}

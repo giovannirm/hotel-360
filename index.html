@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Minidepartamentos amoblados con recorrido 360° por inmueble. Salas de eventos y local comercial." />
+  <title>Hotel 360 — Espacios para vivir, celebrar y emprender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/detail.css" />
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="nav container">
+      <a href="#inicio" class="nav__brand">
+        <span class="nav__logo">360°</span>
+        <span class="nav__name">Hotel 360</span>
+      </a>
+      <button class="nav__toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="#espacios">Espacios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <a href="#" class="btn btn--whatsapp btn--sm" data-whatsapp>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Asesor
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <span class="pill">Recorrido 360° por inmueble</span>
+          <span class="pill pill--gold">Todo amoblado</span>
+        </div>
+        <h1 class="hero__title">Vive, celebra y emprende en un solo lugar</h1>
+        <p class="hero__lead">
+          Explora cada espacio en 360° antes de decidir. Minidepartamentos por día o mes,
+          salas de eventos y local comercial con asesoría inmediata por WhatsApp.
+        </p>
+        <div class="hero__cta">
+          <a href="#espacios" class="btn btn--primary btn--lg">Explorar espacios</a>
+        </div>
+        <div class="hero__metrics">
+          <div class="metric">
+            <strong data-stat-apartments>6</strong>
+            <span>Minidepartamentos</span>
+          </div>
+          <div class="metric">
+            <strong data-stat-events>2</strong>
+            <span>Salas de eventos</span>
+          </div>
+          <div class="metric">
+            <strong data-stat-commercial>1</strong>
+            <span>Local comercial</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__image-wrap">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80" alt="Interior premium amoblado" />
+          <div class="hero__float hero__float--price">
+            <span>Desde</span>
+            <strong>S/ 25</strong>
+            <small>por noche</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--alt" id="espacios">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-header__tag">Catálogo</span>
+          <h2 class="section-header__title">Todos nuestros espacios</h2>
+          <p class="section-header__desc">
+            Cada espacio incluye galería de fotos, recorrido 360° y cotización directa con asesor.
+          </p>
+        </header>
+
+        <div class="filter-bar" role="tablist">
+          <button class="filter-bar__btn is-active" data-filter="todos" role="tab">Todos <span class="filter-count" data-count>9</span></button>
+          <button class="filter-bar__btn" data-filter="minidepartamento" role="tab">Minidepartamentos</button>
+          <button class="filter-bar__btn" data-filter="evento" role="tab">Salas de eventos</button>
+          <button class="filter-bar__btn" data-filter="comercial" role="tab">Local comercial</button>
+        </div>
+
+        <div class="spaces-grid" id="spacesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="container">
+        <div class="features__grid">
+          <article class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9.5 12 4l9 5.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><path d="M9 21V12h6v9"/></svg>
+            </div>
+            <h3>100% amoblado</h3>
+            <p>Muebles, electrodomésticos y utensilios listos para tu llegada.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Por día o mes</h3>
+            <p>Flexibilidad total: estadías cortas o contratos mensuales.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20"/><path d="M2 12h20"/></svg>
+            </div>
+            <h3>Tour 360° por espacio</h3>
+            <p>Recorre cada ambiente antes de reservar, desde cualquier dispositivo.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Asesoría WhatsApp</h3>
+            <p>Cotiza o reserva al instante con un asesor disponible.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="contact__card">
+          <div class="contact__info">
+            <span class="section-header__tag">¿Listo para reservar?</span>
+            <h2 class="contact__title">Habla con un asesor ahora</h2>
+            <p>Te ayudamos a elegir el espacio correcto, confirmar disponibilidad y cerrar tu reserva.</p>
+            <ul class="contact__benefits">
+              <li>Respuesta en minutos</li>
+              <li>Cotización sin compromiso</li>
+              <li>Visitas presenciales coordinadas</li>
+            </ul>
+          </div>
+          <div class="contact__action">
+            <p>Selecciona un espacio arriba o escríbenos directamente:</p>
+            <a href="#" class="btn btn--whatsapp btn--lg" data-whatsapp>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Contactar por WhatsApp
+            </a>
+            <p class="contact__hours">Horario: Lun – Dom, 8:00 a.m. – 9:00 p.m.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo">360°</span>
+        <span>Hotel 360</span>
+      </div>
+      <p>Minidepartamentos · Salas de eventos · Local comercial</p>
+      <p class="footer__copy">&copy; 2026 Hotel 360. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modal: Detalle del inmueble -->
+  <div class="modal modal--detail" id="detailModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel modal__panel--detail" role="dialog" aria-modal="true">
+      <button class="modal__close modal__close--floating" data-close aria-label="Cerrar">&times;</button>
+      <div class="detail__body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
